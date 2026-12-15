@@ -1,0 +1,37 @@
+project:
+  type: website
+
+lang: vi
+# Quarto chưa có bản dịch tiếng Việt nên tự đặt các nhãn hay gặp
+language:
+  title-block-published: "Ngày đăng"
+  toc-title-document: "Trong bài"
+  toc-title-website: "Trong bài"
+  listing-page-category-all: "Tất cả"
+  listing-page-field-categories: "Chủ đề"
+  listing-page-no-matches: "Chưa có bài nào"
+  listing-page-filter: "Tìm bài"
+  search-label: "Tìm kiếm"
+  search-no-results-text: "Không tìm thấy"
+  toggle-dark-mode: "Đổi giao diện sáng/tối"
+
+website:
+  title: "Stuck With AI"
+  navbar:
+    left:
+      - href: index.qmd
+        text: Bài viết
+      - href: about.qmd
+        text: Giới thiệu
+    right:
+      - icon: github
+        href: https://github.com/TienNguyen0712   # sửa thành tên GitHub của bạn
+
+format:
+  html:
+    theme:
+      light: [flatly, theme.scss, light.scss]
+      dark: [darkly, theme.scss]
+    toc: true
+    code-copy: true
+    code-overflow: wrap

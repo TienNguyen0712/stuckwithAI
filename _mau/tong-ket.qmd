@@ -1,0 +1,28 @@
+---
+# MẪU BÀI TỔNG KẾT — copy file này thành posts/YYYY-MM-DD-tuan-N/index.qmd
+title: "Tuần N: <chủ đề>"
+date: YYYY-MM-DD
+categories: [Tổng kết]
+---
+
+## Tuần này học gì
+
+- <những gì đã học xong>
+
+## Ví dụ code
+
+```{python}
+# phần "Làm" của tuần: code chính và kết quả
+```
+
+## Chỗ mình bị kẹt và cách gỡ
+
+<lỗi gì, vì sao, sửa thế nào>
+
+## Còn chưa hiểu
+
+- <...>
+
+## Tài liệu
+
+- <sách, chương, trang>

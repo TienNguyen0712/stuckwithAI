@@ -1,0 +1,9 @@
+---
+# MẪU NHẬT KÝ — copy file này thành posts/YYYY-MM-DD-ten-bai/index.qmd
+# Bài ở đây sẽ công khai. Chuyện riêng tư thật sự đừng để trong thư mục blog/.
+title: "<tiêu đề tự do>"
+date: YYYY-MM-DD
+categories: [Nhật ký]
+---
+
+<!-- Viết tự do. Bí ý thì thử: Hôm nay thế nào? Điều gì làm mình vui hay bực? Điều gì muốn nhớ lại sau này? -->

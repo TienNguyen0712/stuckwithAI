@@ -1,0 +1,41 @@
+---
+# MẪU BÀI PAPER — copy file này thành posts/YYYY-MM-DD-ten-paper/index.qmd
+title: "Paper: <tên bài báo> (<năm>)"
+date: YYYY-MM-DD
+categories: [Paper, <chủ đề>]
+---
+
+**Thông tin:** <tác giả> · <hội nghị/tạp chí> · <năm> · [link](https://...)
+
+**Tóm tắt 1–2 câu:** <bài báo làm gì, kết quả chính>
+
+## Bài toán
+
+<vấn đề gì, vì sao quan trọng, cách cũ đang vướng ở đâu>
+
+## Điểm mới
+
+<khác các nghiên cứu trước ở chỗ nào>
+
+## Phương pháp
+
+<giải thích bằng lời của mình, công thức chính, hình (tự vẽ lại hoặc ghi rõ nguồn)>
+
+## Thí nghiệm và kết quả
+
+<dữ liệu, so với phương pháp nào, đo bằng gì, con số chính>
+
+## Hạn chế
+
+- Tác giả tự nêu: <...>
+- Mình thấy thêm: <...>
+
+## Mình nghĩ gì
+
+<áp dụng được vào đâu, chỗ chưa hiểu, câu hỏi còn mở>
+
+## Tự mô phỏng (nếu có)
+
+```{python}
+# đoạn code nhỏ cài lại ý chính của paper
+```

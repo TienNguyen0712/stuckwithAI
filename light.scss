@@ -1,0 +1,21 @@
+/*-- scss:defaults --*/
+$ink: #1F2933;
+$muted: #5B6470;
+$accent: #4F5FB0;   // tông #8094DC làm đậm để chữ link đủ tương phản trên nền trắng
+$rule: #E4E7EC;
+
+$body-bg: #FFFFFF;
+$body-color: $ink;
+$primary: $accent;
+$link-color: $accent;
+$text-muted: $muted;
+
+$navbar-bg: #FFFFFF;
+$navbar-fg: $muted;
+$navbar-hl: $ink;
+
+$code-block-bg: #F4F5F8;
+$code-color: $ink;
+
+/*-- scss:rules --*/
+.navbar { border-bottom: 1px solid $rule; }

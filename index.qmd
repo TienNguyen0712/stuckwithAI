@@ -1,0 +1,10 @@
+---
+title: "Nhật ký học"
+listing:
+  contents: posts
+  sort: "date desc"
+  type: default
+  categories: true
+  sort-ui: false
+  fields: [date, title, description, categories]
+---

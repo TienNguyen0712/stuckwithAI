@@ -1,0 +1,26 @@
+---
+title: "Vì sao mình bắt đầu blog này"
+date: 2026-12-15
+categories: [nhat-ky]
+---
+
+## Mình đang ở đâu
+
+Hiện tại ngay tại thời điểm viết blog này mình đang là sinh viên năm 4 học chuyên ngành Khoa học dữ liệu. Trường của mình không phải là một trường top hay có chương trình đào tạo xuất sắc, nhưng mình đang cố gắng để có thể hiểu hết toàn bộ "cái đẹp" của AI. 
+
+Tuy nhiên trong suốt quá trình đó mình nhận thấy mình chưa hoàn toàn hiểu rõ cũng như chưa thể tự tay thực hiện hay mô phỏng một phương pháp nào trong AI mà chỉ là dùng thư viện thuần túy. Đó là lý do vì sao mình lập blog này mục tiêu là để bản thân tổng quát lại các kiến thức mình đã học đồng thời cũng là nơi để mình rèn luyện bắt đầu từ con số 0
+
+Đó chính là ra sự ra đời của "Stuck With AI"
+
+## Mình muốn đi tới đâu
+
+Mục tiêu trong tương lai gần của mình là trờ thành một AI Engineer hoặc ML Engineer có thể trực tiếp tham gia (hands-on) một dự án nào đó của một công ty. Có thể tiếp xúc tìm hiểu và có thể luyện tập việc giải quyết các vấn đề trong doanh nghiệp. Tương lai xa có thể tự làm nghiên cứu và mở rộng vốn hiểu biết của mình
+
+## Blog này sẽ có gì
+
+Mỗi bài mình viết sẽ đi giải quyết các vấn đề mình gặp phải cách mình giải quyết nó có thể mô phỏng và kết quả khi thực hành. Sẽ có hai loại bài:
+
+- **TIL**: ghi chú ngắn mỗi khi học được một khái niệm hoặc gỡ được một lỗi.
+- **Tổng kết tuần**: tuần đó học gì, làm bài gì, chỗ nào còn chưa hiểu.
+- **Nhật ký**: Nơi mình nói vu vơ 
+- **Giải thích paper**: Tóm tắt một số bài báo mình đọc, nội dung sẽ là vấn đề giải quyết, điểm mới, phương pháp, kết quả, hạn chết và mình học được gì từ nó 

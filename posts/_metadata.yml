@@ -1,0 +1,3 @@
+# Áp dụng cho mọi bài trong posts/
+# Không chạy lại code của bài cũ mỗi lần render; kết quả lưu trong _freeze/ (nhớ commit thư mục này)
+freeze: true

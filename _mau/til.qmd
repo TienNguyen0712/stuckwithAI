@@ -1,0 +1,16 @@
+---
+# MẪU BÀI TIL — copy file này thành posts/YYYY-MM-DD-ten-bai/index.qmd
+title: "TIL: <khái niệm vừa học>"
+date: YYYY-MM-DD
+categories: [TIL, <chủ đề>]
+---
+
+**Một câu:** <khái niệm này là gì, nói bằng lời của mình>
+
+```{python}
+# ví dụ nhỏ nhất chạy được
+```
+
+**Chỗ mình từng hiểu sai:** <...>
+
+**Nguồn:** <sách, chương, trang>

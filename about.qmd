@@ -1,0 +1,10 @@
+---
+title: "Giới thiệu"
+---
+
+<!-- Sửa đoạn dưới bằng lời của bạn -->
+
+Mình là sinh viên Data Science. Blog này ghi lại quá trình mình học từ con số 0:
+mỗi tuần học gì, chỗ nào bị kẹt và gỡ ra thế nào.
+
+- GitHub: [TienNguyen0712](https://github.com/TienNguyen0712)
