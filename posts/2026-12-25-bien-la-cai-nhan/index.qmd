@@ -1,0 +1,60 @@
+---
+title: "TIL: Biến là cái nhãn, không phải cái hộp"
+date: 2026-12-25
+categories: [TIL, Python]
+---
+
+Cách mình luôn mắc lỗi trong việc xác nhận sự thay đổi của biến trong Python, điều mình nhận ra và Rút kinh nghiệm khi gặp code lạ
+
+## **Mình từng nghĩ gì**
+
+Ta có dòng code như sau:
+
+```python 
+a = [1, 2, 3, 4, 5]
+b = a
+b[0] = 100 
+print(a) 
+c = b + [1]
+print(c)
+```
+
+Mình đoán kết quả của hai dòng `print` sẽ là `[1, 2, 3, 4, 5]` và `[100, 2, 3, 4, 5, 1]`. Bạn chắc 
+phải có chung đáp án như mình đúng không? 
+Tuy nhiên khi mình chạy code trên máy tính hay bất kỳ nơi nào có cài đặt sẵn Python thì lại cho kết quả khác dòng. 
+Cụ thể `print(a)` có kết quả `[100, 2, 3, 4, 5]` và dòng `print(c)` có kết quả `[100, 2, 3, 4, 5, 1]`
+
+Mình tự hỏi sai ở đâu và tại sao lại như vậy? Câu hỏi đó khiến mình tò mò tìm hiểu và hóa ra **Biến không chỉ đơn giản là biến**
+
+## **Chỗ mình từng hiểu sai:** 
+
+Trước giờ mình nghĩ dù biến có được gán cho một giá trị nào đó thì khi mà mình thay đổi giá trị của biến đó thì nó sẽ 
+hiển nhiên không ảnh hưởng tới các biến mà trước đó giá trị được gán tức là giả sử mình gán `a = [1, 2, 3]` và `b = a` hay `c = b + [1]` như ở trên
+thì cho dù có như thế nào thì kết quả sau cùng khi mà mình gọi tới `a, b, c` sẽ khác nhau  
+
+Sự khác nhau của `a += [4]` và `a = a + [4]` chính là việc ta sẽ xem nó như là một đối tượng *(object)* 
+
+- Tức là nếu `a += [4]` thì đang trỏ về chính đối tượng a và cập nhật trên chính bản thân nó 
+- Trong khi `a = a + [4]` thực hiện tạo một list mới, chép các phần tử a sang, rồi chuyển nhãn a sang list mới 
+
+Giả sử 
+
+| `a = [1, 2, 3]; b = a` | a | b | a is b | 
+| --- | --- | --- | --- | 
+| a += [4] | [1, 2, 3, 4] | [1, 2, 3, 4] | True | 
+| a = a + [4] | [1, 2, 3, 4] | [1, 2, 3] | False | 
+
+Tương tự như vậy mình cũng sẽ có 
+
+- `[[0] * 3] * 2` Tức hai dòng của ma trận là cùng một list, nên khi sửa một dòng thì dòng kia đổi theo 
+
+## **Bài học mình rút ra** 
+
+Trước đây mình nghĩ rằng biến chỉ là cái hộp chứa bên trong là do trong lập trình C, C++ trước khi khai báo gì mới là sẽ hỏi kiểu dữ liệu biến là gì `int b = a` code này chép giá trị sang ô nhớ riêng,
+nên biến mới giống cái hộp, bên cạnh đó mình cũng không quan tâm là biến này sẽ gán như thế nào ? Cũng không cần bận tâm là biến này trỏ ra sao. Tuy nhiên khi chuyển sang Python 
+sự đơn giản đánh đổi với phải hiểu sâu về biến. Từ giờ mình đã biết Biến chính là một cái tên gán vào đối tượng (object) và phải cẩn trọng khi làm việc với nó
+
+Sau này khi gặp code lạ mình sẽ phải kiểm tra xem chúng có tương đương nhau, hay trỏ chung về một object hay không bằng `==` và `is`. 
+
+Cuối cùng Biến không là cái hộp mà nó là cái nhãn chỉ đích danh 1 object. Ta không thể xem 2 biến là giống nhau chỉ vì chúng trông có vẻ cùng giá trị với nhau. Ta nên kiểm tra lại 
+đôi khi `==` True so với giá trị nhưng khi `is` thì ra False so với object

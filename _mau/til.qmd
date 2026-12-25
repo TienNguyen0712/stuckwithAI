@@ -7,7 +7,7 @@ categories: [TIL, <chủ đề>]
 
 **Một câu:** <khái niệm này là gì, nói bằng lời của mình>
 
-```{python}
+```python
 # ví dụ nhỏ nhất chạy được
 ```
 

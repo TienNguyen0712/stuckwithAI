@@ -11,7 +11,7 @@ categories: [Tổng kết]
 
 ## Ví dụ code
 
-```{python}
+```python
 # phần "Làm" của tuần: code chính và kết quả
 ```
 
