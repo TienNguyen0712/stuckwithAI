@@ -1,5 +1,47 @@
 [
   {
+    "objectID": "posts/2026-12-25-bien-la-cai-nhan/index.html",
+    "href": "posts/2026-12-25-bien-la-cai-nhan/index.html",
+    "title": "TIL: Biến là cái nhãn, không phải cái hộp",
+    "section": "",
+    "text": "Cách mình luôn mắc lỗi trong việc xác nhận sự thay đổi của biến trong Python, điều mình nhận ra và Rút kinh nghiệm khi gặp code lạ"
+  },
+  {
+    "objectID": "posts/2026-12-25-bien-la-cai-nhan/index.html#mình-từng-nghĩ-gì",
+    "href": "posts/2026-12-25-bien-la-cai-nhan/index.html#mình-từng-nghĩ-gì",
+    "title": "TIL: Biến là cái nhãn, không phải cái hộp",
+    "section": "Mình từng nghĩ gì",
+    "text": "Mình từng nghĩ gì\nTa có dòng code như sau:\na = [1, 2, 3, 4, 5]\nb = a\nb[0] = 100 \nprint(a) \nc = b + [1]\nprint(c)\nMình đoán kết quả của hai dòng print sẽ là [1, 2, 3, 4, 5] và [100, 2, 3, 4, 5, 1]. Bạn chắc phải có chung đáp án như mình đúng không? Tuy nhiên khi mình chạy code trên máy tính hay bất kỳ nơi nào có cài đặt sẵn Python thì lại cho kết quả khác dòng. Cụ thể print(a) có kết quả [100, 2, 3, 4, 5] và dòng print(c) có kết quả [100, 2, 3, 4, 5, 1]\nMình tự hỏi sai ở đâu và tại sao lại như vậy? Câu hỏi đó khiến mình tò mò tìm hiểu và hóa ra Biến không chỉ đơn giản là biến"
+  },
+  {
+    "objectID": "posts/2026-12-25-bien-la-cai-nhan/index.html#chỗ-mình-từng-hiểu-sai",
+    "href": "posts/2026-12-25-bien-la-cai-nhan/index.html#chỗ-mình-từng-hiểu-sai",
+    "title": "TIL: Biến là cái nhãn, không phải cái hộp",
+    "section": "Chỗ mình từng hiểu sai:",
+    "text": "Chỗ mình từng hiểu sai:\nTrước giờ mình nghĩ dù biến có được gán cho một giá trị nào đó thì khi mà mình thay đổi giá trị của biến đó thì nó sẽ hiển nhiên không ảnh hưởng tới các biến mà trước đó giá trị được gán tức là giả sử mình gán a = [1, 2, 3] và b = a hay c = b + [1] như ở trên thì cho dù có như thế nào thì kết quả sau cùng khi mà mình gọi tới a, b, c sẽ khác nhau\nSự khác nhau của a += [4] và a = a + [4] chính là việc ta sẽ xem nó như là một đối tượng (object)\n\nTức là nếu a += [4] thì đang trỏ về chính đối tượng a và cập nhật trên chính bản thân nó\nTrong khi a = a + [4] thực hiện tạo một list mới, chép các phần tử a sang, rồi chuyển nhãn a sang list mới\n\nGiả sử\n\n\n\na = [1, 2, 3]; b = a\na\nb\na is b\n\n\n\n\na += [4]\n[1, 2, 3, 4]\n[1, 2, 3, 4]\nTrue\n\n\na = a + [4]\n[1, 2, 3, 4]\n[1, 2, 3]\nFalse\n\n\n\nTương tự như vậy mình cũng sẽ có\n\n[[0] * 3] * 2 Tức hai dòng của ma trận là cùng một list, nên khi sửa một dòng thì dòng kia đổi theo"
+  },
+  {
+    "objectID": "posts/2026-12-25-bien-la-cai-nhan/index.html#bài-học-mình-rút-ra",
+    "href": "posts/2026-12-25-bien-la-cai-nhan/index.html#bài-học-mình-rút-ra",
+    "title": "TIL: Biến là cái nhãn, không phải cái hộp",
+    "section": "Bài học mình rút ra",
+    "text": "Bài học mình rút ra\nTrước đây mình nghĩ rằng biến chỉ là cái hộp chứa bên trong là do trong lập trình C, C++ trước khi khai báo gì mới là sẽ hỏi kiểu dữ liệu biến là gì int b = a code này chép giá trị sang ô nhớ riêng, nên biến mới giống cái hộp, bên cạnh đó mình cũng không quan tâm là biến này sẽ gán như thế nào ? Cũng không cần bận tâm là biến này trỏ ra sao. Tuy nhiên khi chuyển sang Python sự đơn giản đánh đổi với phải hiểu sâu về biến. Từ giờ mình đã biết Biến chính là một cái tên gán vào đối tượng (object) và phải cẩn trọng khi làm việc với nó\nSau này khi gặp code lạ mình sẽ phải kiểm tra xem chúng có tương đương nhau, hay trỏ chung về một object hay không bằng == và is.\nCuối cùng Biến không là cái hộp mà nó là cái nhãn chỉ đích danh 1 object. Ta không thể xem 2 biến là giống nhau chỉ vì chúng trông có vẻ cùng giá trị với nhau. Ta nên kiểm tra lại đôi khi == True so với giá trị nhưng khi is thì ra False so với object"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Nhật ký học",
+    "section": "",
+    "text": "TIL: Biến là cái nhãn, không phải cái hộp\n\n\n\nTIL\n\nPython\n\n\n\n\n\n\n\n\n\n\n\n25 thg 12, 2026\n\n\n\n\n\n\n\nVì sao mình bắt đầu blog này\n\n\n\nNhật ký\n\n\n\n\n\n\n\n\n\n\n\n15 thg 12, 2026\n\n\n\n\n\nChưa có bài nào"
+  },
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "Giới thiệu",
+    "section": "",
+    "text": "Mình là sinh viên Data Science. Blog này ghi lại quá trình mình học từ con số 0: mỗi tuần học gì, chỗ nào bị kẹt và gỡ ra thế nào.\n\nGitHub: TienNguyen0712"
+  },
+  {
     "objectID": "posts/2026-12-15-vi-sao-bat-dau/index.html",
     "href": "posts/2026-12-15-vi-sao-bat-dau/index.html",
     "title": "Vì sao mình bắt đầu blog này",
@@ -26,19 +68,5 @@
     "title": "Vì sao mình bắt đầu blog này",
     "section": "Blog này sẽ có gì",
     "text": "Blog này sẽ có gì\nMỗi bài mình viết sẽ đi giải quyết các vấn đề mình gặp phải cách mình giải quyết nó có thể mô phỏng và kết quả khi thực hành. Sẽ có hai loại bài:\n\nTIL: ghi chú ngắn mỗi khi học được một khái niệm hoặc gỡ được một lỗi.\nTổng kết tuần: tuần đó học gì, làm bài gì, chỗ nào còn chưa hiểu.\nNhật ký: Nơi mình nói vu vơ\nGiải thích paper: Tóm tắt một số bài báo mình đọc, nội dung sẽ là vấn đề giải quyết, điểm mới, phương pháp, kết quả, hạn chết và mình học được gì từ nó"
-  },
-  {
-    "objectID": "about.html",
-    "href": "about.html",
-    "title": "Giới thiệu",
-    "section": "",
-    "text": "Mình là sinh viên Data Science. Blog này ghi lại quá trình mình học từ con số 0: mỗi tuần học gì, chỗ nào bị kẹt và gỡ ra thế nào.\n\nGitHub: TienNguyen0712"
-  },
-  {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "Nhật ký học",
-    "section": "",
-    "text": "Vì sao mình bắt đầu blog này\n\n\n\nnhat-ky\n\n\n\n\n\n\n\n\n\n\n\n15 thg 12, 2026\n\n\n\n\n\nChưa có bài nào"
   }
 ]
